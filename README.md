@@ -4,6 +4,7 @@
 
 ![Status: source-available](https://img.shields.io/badge/status-source--available-red)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+[![Website](https://img.shields.io/badge/website-perrylink.github.io%2Fnc--licenses-blue)](https://perrylink.github.io/nc-licenses/)
 [![Gitee mirror](https://img.shields.io/badge/Gitee-mirror-c71d23?logo=gitee)](https://gitee.com/perrylink/nc-licenses)
 [![GitCode mirror](https://img.shields.io/badge/GitCode-mirror-2f6f4f)](https://gitcode.com/PerryLink/nc-licenses)
 
