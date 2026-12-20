@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://perrylink.github.io/nc-licenses/sitemap.xml

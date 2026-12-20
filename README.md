@@ -1,6 +1,8 @@
-# PerryLink NC License Family - No-Claude Copyleft & Attribution Licenses
+# No-Claude Copyleft Licenses - PerryLink NC License Family
 
 *Independent project; not affiliated with Anthropic, PBC, the Free Software Foundation, Mozilla Foundation, Creative Commons, or the European Union.*
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [中文网页](https://perrylink.github.io/nc-licenses/zh/)
 
 ![Status: source-available](https://img.shields.io/badge/status-source--available-red)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
@@ -12,7 +14,7 @@
 
 This is the canonical index for the seven **PerryLink NC** licenses. They keep the No-Claude exclusion used by [MITNC-1.0](https://github.com/the-shop/mitnc) and [Apache 2.0-NC](https://github.com/try-works/apachenc), and add copyleft or attribution obligations for projects that want more than a permissive license.
 
-**Status:** source-available custom licenses, **not** open source under the Open Source Definition and not approved by the OSI or FSF. They have no SPDX License List identifiers; use the `LicenseRef-...` identifiers below. See [Caveats](#caveats).
+**Status:** source-available custom licenses, **not** open source under the Open Source Definition and not approved by the OSI or FSF. They have no SPDX License List identifiers; use the `LicenseRef-PerryLink-...` identifiers below. See [Caveats](#caveats).
 
 ## The seven licenses
 
@@ -56,12 +58,36 @@ The No-Claude exclusion and the definition of "Excluded Party" are adapted from 
 
 ## Caveats
 
-- **NoClaude means No Claude, not NonCommercial.** NC does not forbid commercial use by non-Excluded Parties.
-- **Source-available, not OSI/FSF-approved.** OSD section 5 forbids targeting specific persons or groups. GitHub will show these licenses as Other / NOASSERTION; use `LicenseRef-...` identifiers, not bare names, in fields that validate SPDX.
+- **NC means No Claude, not NonCommercial.** NC does not forbid commercial use by non-Excluded Parties.
+- **Source-available, not OSI/FSF-approved.** OSD section 5 forbids targeting specific persons or groups. GitHub will show these licenses as Other / NOASSERTION; use `LicenseRef-PerryLink-...` identifiers, not bare names, in fields that validate SPDX.
 - **Names are not unique.** Unrelated earlier projects use names such as GPLNC and AGPLNC for different license texts and their own LicenseRef identifiers. This is the PerryLink edition; cite the full URL and the `LicenseRef-PerryLink-...` identifiers in the table above, and include the full license text when distributing.
 - **Not the upstream licenses.** GPLNC-1.0 is not GNU GPLv3, LGPLNC-1.0 is not GNU LGPL, EUPLNC-1.0 is not the EUPL, BYNC-1.0 is not a Creative Commons license or CC BY-NC, and MPLNC-1.0 is not MPL 2.0.
 - **Not legal advice.** Party-specific exclusions and standard terms are legally untested in many jurisdictions. Consult qualified counsel for high-risk or commercial use.
 - **No machine-readable TDM signal.** The licenses make conditional TDM reservations where law permits them; they are not a technical access control.
+
+## FAQ
+
+**Is PerryLink GPLNC-1.0 open source?**
+No. GPLNC-1.0 (PerryLink edition; `LicenseRef-PerryLink-GPLNC-1.0`; https://github.com/PerryLink/gplnc) is source-available, not open source: it is not OSI- or FSF-approved and GitHub shows it as Other / NOASSERTION. The same is true for every PerryLink edition listed above.
+
+**Does NC mean NonCommercial?**
+No. NC means No Claude: the licenses withhold rights from Anthropic, PBC and the Excluded Parties, while commercial use by other parties is allowed. For example, GPLNC-1.0 (PerryLink edition; `LicenseRef-PerryLink-GPLNC-1.0`; https://github.com/PerryLink/gplnc).
+
+**Which of the seven should I use?**
+Use GPLNC-1.0 for strong distribution copyleft; AGPLNC-1.0 when network use should trigger source disclosure; GPL2NC-1.0 for a GPLv2-style model without an express patent grant; MPLNC-1.0 for file-level copyleft; LGPLNC-1.0 for library-linking permissions on GPLNC-1.0; EUPLNC-1.0 for an independently drafted, EUPL-1.2-inspired reciprocal license; and BYNC-1.0 for attribution-only terms. The table above lists the full identifiers and URLs for all seven.
+
+**Is PerryLink GPLNC-1.0 the same as other projects that use the name GPLNC-1.0?**
+No. Other projects use similar short names for different license texts. This is the PerryLink edition; cite the full URL and the `LicenseRef-PerryLink-...` identifier. See the caveats above.
+
+**Why does the LICENSE include MITNC-1.0 text?**
+The No-Claude exclusion and the definition of "Excluded Party" are adapted from MITNC-1.0, Copyright (c) 2026 The Shop, and the full notice is reproduced for attribution. This is not MITNC-1.0, and the attribution is not an adoption or endorsement.
+
+**Can I combine these licenses with GPLv3, AGPLv3 or MPL-2.0 code, and are they enforceable?**
+Not without separate permission: the PerryLink editions are not the GNU, MPL, EUPL or Creative Commons licenses and are not compatible with those licenses by default; see each repository for compatibility notes. Enforceability of party-specific exclusions is untested in many jurisdictions. This is not legal advice.
+
+## Version and governance
+
+Each license is version 1.0 (2026-12-20). The License Steward is PerryLink. A later version must not grant any rights to, or remove or weaken the restriction against, an Excluded Party, and the steward and any successor must not be an Excluded Party. See the individual licenses for details. For questions about this index, open an issue at https://github.com/PerryLink/nc-licenses/issues.
 
 ## License
 
@@ -69,6 +95,7 @@ The original contents of this repository are made available under [BYNC-1.0](htt
 
 ## See also
 
+- [Landing page](https://perrylink.github.io/nc-licenses/) and [Chinese page](https://perrylink.github.io/nc-licenses/zh/) - hosted version of this index
 - [MITNC-1.0](https://github.com/the-shop/mitnc) and [Apache 2.0-NC](https://github.com/try-works/apachenc) - permissive No-Claude licenses
 - [declauded](https://github.com/delip/declauded) - badge and adopter list for projects that ban Anthropic
 - [no-claude.com](https://no-claude.com/) - hosted Apache 2.0-NC license and agent verification service

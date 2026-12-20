@@ -1,4 +1,7 @@
 theme: jekyll-theme-minimal
-title: NC License Family
-description: No-Claude copyleft and attribution licenses by PerryLink
+title: "PerryLink NC License Family"
+description: "Seven source-available No-Claude licenses by PerryLink (LicenseRef-PerryLink-*). NC means No Claude, not NonCommercial; not OSI/FSF-approved."
+lang: en-US
+url: "https://perrylink.github.io"
+baseurl: "/nc-licenses"
 show_downloads: false
