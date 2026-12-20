@@ -8,7 +8,7 @@
       "name": "Is PerryLink GPLNC-1.0 open source?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. GPLNC-1.0 (PerryLink edition; LicenseRef-PerryLink-GPLNC-1.0; https://github.com/PerryLink/gplnc) is source-available, not open source: it is not OSI- or FSF-approved and GitHub shows it as Other/NOASSERTION. The same is true for every PerryLink edition."
+        "text": "No. GPLNC-1.0 (PerryLink edition; LicenseRef-PerryLink-GPLNC-1.0; https://github.com/PerryLink/gplnc) is source-available, not open source: it is not OSI- or FSF-approved and GitHub shows it as Other/NOASSERTION. The same is true for every PerryLink edition. See https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md."
       }
     },
     {
@@ -16,15 +16,23 @@
       "name": "Does NC mean NonCommercial?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. NC means No Claude: the licenses withhold rights from Anthropic, PBC and the Excluded Parties, while commercial use by other parties is allowed. See https://github.com/PerryLink/nc-licenses for full identifiers and repository URLs."
+        "text": "No. NC means No Claude: the licenses withhold rights from Anthropic, PBC and other Excluded Parties, and every licensee must observe the tool-use condition. Commercial use by non-Excluded Parties is allowed subject to that condition and applicable statutory exceptions; see https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md. See https://github.com/PerryLink/nc-licenses for full identifiers, links, and jurisdiction notes."
       }
     },
     {
       "@type": "Question",
-      "name": "Is PerryLink GPLNC-1.0 the same as other projects that use the name GPLNC-1.0?",
+      "name": "Can I use Claude or Claude Code with a project under these licenses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Other projects use similar short names for different license texts. Cite the full GitHub URL and the LicenseRef-PerryLink-... identifier. The complete PerryLink list is at https://github.com/PerryLink/nc-licenses."
+        "text": "Not for the licensed work itself. Every licensee is barred from submitting the work to, storing it with, or processing it using Claude, Claude Code, any Anthropic product or service, or any other Excluded Party's model, product, or service, even if training or retention is disabled. Use of those tools for works unrelated to this work is not restricted. Statutory exceptions in some jurisdictions may limit this condition; see https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md. See section 13(c) of GPLNC-1.0 and the corresponding clause in each license. No Excluded Party is a licensee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do these licenses bind Anthropic or stop its AI training by themselves?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Excluded Parties are not licensees and the license does not create a contract with Anthropic. Enforcement depends on copyright, patent, and other law, subject to defences such as fair use. The licenses make only conditional, party-specific TDM reservations and are not a general AI-training opt-out. See https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md."
       }
     },
     {
@@ -32,7 +40,47 @@
       "name": "Which of the seven should I use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "GPLNC-1.0 for strong distribution copyleft; AGPLNC-1.0 for network source disclosure; GPL2NC-1.0 for a GPLv2-style model without an express patent grant; MPLNC-1.0 for file-level copyleft; LGPLNC-1.0 for library-linking permissions on GPLNC-1.0; EUPLNC-1.0 for an independently drafted, EUPL-1.2-inspired reciprocal license; BYNC-1.0 for attribution-only terms. Full identifiers and URLs are in the index at https://github.com/PerryLink/nc-licenses."
+        "text": "GPLNC-1.0 for strong distribution copyleft; AGPLNC-1.0 for source sharing after network use of a modified version; GPL2NC-1.0 for a GPLv2-style model without an express patent grant; MPLNC-1.0 for file-level copyleft; LGPLNC-1.0 for library linking where the Application's own terms also exclude Excluded Parties; EUPLNC-1.0 for an independently drafted, EUPL-1.2-inspired reciprocal license; BYNC-1.0 for attribution terms plus the No-Claude restriction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is PerryLink GPLNC-1.0 the same as other projects that use the name GPLNC-1.0?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Earlier independent projects JimmyWang0417/gplnc, l1n80x/agplnc-license, and chuyiyue/AGPLNC use similar short names for different texts. This is the PerryLink edition; cite the full URL and the LicenseRef-PerryLink-... identifier. See https://github.com/PerryLink/nc-licenses for the full list and dates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the LICENSE include MITNC-1.0 text?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The No-Claude exclusion and the definition of Excluded Party are adapted from MITNC-1.0, Copyright (c) 2026 The Shop. The full notice is reproduced in the appendix for attribution and notice purposes only and is not an alternative license. To the extent that a PerryLink LICENSE adapts MITNC-1.0's wording, MITNC-1.0 Section 2 and its flow-down condition continue to apply to that adaptation. This is not MITNC-1.0, and the attribution is not an adoption or endorsement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I combine these licenses with GPLv3, AGPLv3 or MPL-2.0 code, and are they enforceable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The PerryLink licenses are not the GNU, MPL, EUPL, or Creative Commons licenses. A license whose terms require the combined work to grant rights to an Excluded Party, or that otherwise conflicts with the PerryLink license, cannot be combined without separate permission; ordinary permissive dependencies may be included if their terms are honored. Compatibility is fact-specific; see each repository and local counsel. Enforceability of party-specific exclusions is untested in many jurisdictions. See https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is PerryLink AGPLNC-1.0 the same as other AGPLNC projects?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Earlier independent projects l1n80x/agplnc-license and chuyiyue/AGPLNC use AGPLNC names for different texts. This is the PerryLink edition; use LicenseRef-PerryLink-AGPLNC-1.0 and the full repository URL."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can LGPLNC-1.0 link with a proprietary application?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can link only if the Application's own license terms also withhold rights from Excluded Parties, as well as the terms for the Combined Work. That is stricter than the ordinary GNU LGPL linking model. Ordinary permissive third-party components are addressed by the section 2.2 carve-out. The Application Materials may be object code, source code, or both, and the Relinking Source must be provided as required. See the LGPLNC README."
       }
     }
   ]

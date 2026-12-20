@@ -7,7 +7,7 @@
     {% if page.lang == 'zh-CN' %}
       {% assign meta_title = page.title | default: 'No-Claude 许可证家族（PerryLink 版）' %}
     {% else %}
-      {% assign meta_title = 'No-Claude Copyleft Licenses — PerryLink NC License Family' %}
+      {% assign meta_title = 'No-Claude Copyleft & Attribution Licenses — PerryLink NC License Family' %}
     {% endif %}
     {% assign meta_description = page.description | default: site.description %}
     <title>{{ meta_title | escape }}</title>
@@ -31,7 +31,7 @@
     <meta property="og:image" content="https://perrylink.github.io/nc-licenses/assets/og.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="No-Claude Copyleft Licenses - PerryLink NC License Family">
+    <meta property="og:image:alt" content="{% if page.lang == 'zh-CN' %}No-Claude 许可证家族（PerryLink 版）{% else %}No-Claude Copyleft & Attribution Licenses - PerryLink NC License Family{% endif %}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://perrylink.github.io/nc-licenses/assets/og.png">
     {% if page.lang != 'zh-CN' %}{% include faq-jsonld.html %}{% endif %}
@@ -43,8 +43,8 @@
   <body>
     <div class="wrapper">
       <header>
-        <h1><a href="{{ '/' | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
-        <p>{{ site.description | default: site.github.project_tagline }}</p>
+        <div class="site-title" style="font-size: 28px; line-height: 1.1; margin: 0 0 20px; font-weight: 700;"><a href="{{ '/' | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></div>
+        <p>{{ page.tagline | default: site.description | default: site.github.project_tagline }}</p>
         {% if site.github.is_project_page %}
         <p class="view"><a href="{{ site.github.repository_url }}">View the Project on GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
         {% endif %}
@@ -65,7 +65,7 @@
         {% if site.github.is_project_page %}
         <p>This project is maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a></p>
         {% endif %}
-        <p><small><a href="https://github.com/PerryLink/nc-licenses">Repository</a> · <a href="https://github.com/PerryLink/nc-licenses/blob/main/LICENSE">BYNC-1.0</a> · Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
+        <p><small><a href="https://github.com/PerryLink/nc-licenses">Repository</a> · <a href="https://github.com/PerryLink/nc-licenses/blob/main/LICENSE">BYNC-1.0</a> · <a href="https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md">Legal notes</a> · Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
       </footer>
     </div>
     <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
