@@ -1,4 +1,4 @@
-# NC License Family - No-Claude Copyleft & Attribution Licenses
+# PerryLink NC License Family - No-Claude Copyleft & Attribution Licenses
 
 *Independent project; not affiliated with Anthropic, PBC, the Free Software Foundation, Mozilla Foundation, Creative Commons, or the European Union.*
 
@@ -10,7 +10,7 @@
 
 **NC means No Claude, not NonCommercial.** Everyone other than Anthropic, PBC and other Excluded Parties gets broad rights; commercial use by non-Excluded Parties is permitted.
 
-This is the canonical index for the seven **NC** licenses by PerryLink. They keep the No-Claude exclusion used by [MITNC-1.0](https://github.com/the-shop/mitnc) and [Apache 2.0-NC](https://github.com/try-works/apachenc), and add copyleft or attribution obligations for projects that want more than a permissive license.
+This is the canonical index for the seven **PerryLink NC** licenses. They keep the No-Claude exclusion used by [MITNC-1.0](https://github.com/the-shop/mitnc) and [Apache 2.0-NC](https://github.com/try-works/apachenc), and add copyleft or attribution obligations for projects that want more than a permissive license.
 
 **Status:** source-available custom licenses, **not** open source under the Open Source Definition and not approved by the OSI or FSF. They have no SPDX License List identifiers; use the `LicenseRef-...` identifiers below. See [Caveats](#caveats).
 
@@ -18,13 +18,13 @@ This is the canonical index for the seven **NC** licenses by PerryLink. They kee
 
 | License | Based on | Obligation model | SPDX identifier | Use it when |
 | --- | --- | --- | --- | --- |
-| [GPLNC-1.0](https://github.com/PerryLink/gplnc) | GPLv3 (modified) | Strong copyleft; source on distribution | `LicenseRef-GPLNC-1.0` | You want GPLv3-style reciprocity plus the No-Claude exclusion. |
-| [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | AGPLv3 (modified) | Strong copyleft + network source offer | `LicenseRef-AGPLNC-1.0` | Network/server use should also trigger source-sharing duties. |
-| [GPL2NC-1.0](https://github.com/PerryLink/gpl2nc) | GPLv2 (modified) | Strong copyleft; no express patent grant | `LicenseRef-GPL2NC-1.0` | You want a shorter, GPLv2-style reciprocal license. |
-| [MPLNC-1.0](https://github.com/PerryLink/mplnc) | MPL-2.0 (modified) | File-level copyleft | `LicenseRef-MPLNC-1.0` | You want to bring improvements to covered files back while keeping other files under other terms. |
-| [LGPLNC-1.0](https://github.com/PerryLink/lgplnc) | Independently drafted library additional permissions for GPLNC-1.0 | Library-linking permissions on top of GPLNC-1.0 | `LicenseRef-LGPLNC-1.0` | You are licensing a library that Applications should be able to link with under other terms. |
-| [EUPLNC-1.0](https://github.com/PerryLink/euplnc) | Independently drafted, EUPL-1.2-inspired | Broad grant + reciprocal source sharing on distribution | `LicenseRef-EUPLNC-1.0` | You want EUPL-style broad rights without the EUPL's compatibility appendix. |
-| [BYNC-1.0](https://github.com/PerryLink/bync) | Adapted from CC BY 4.0 | Attribution only | `LicenseRef-BYNC-1.0` | You want the minimum: attribution plus the No-Claude exclusion. |
+| [GPLNC-1.0](https://github.com/PerryLink/gplnc) | GPLv3 (modified) | Strong copyleft; source on distribution | `LicenseRef-PerryLink-GPLNC-1.0` | You want GPLv3-style reciprocity plus the No-Claude exclusion. |
+| [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | AGPLv3 (modified) | Strong copyleft + network source offer | `LicenseRef-PerryLink-AGPLNC-1.0` | Network/server use should also trigger source-sharing duties. |
+| [GPL2NC-1.0](https://github.com/PerryLink/gpl2nc) | GPLv2 (modified) | Strong copyleft; no express patent grant | `LicenseRef-PerryLink-GPL2NC-1.0` | You want a shorter, GPLv2-style reciprocal license. |
+| [MPLNC-1.0](https://github.com/PerryLink/mplnc) | MPL-2.0 (modified) | File-level copyleft | `LicenseRef-PerryLink-MPLNC-1.0` | You want to bring improvements to covered files back while keeping other files under other terms. |
+| [LGPLNC-1.0](https://github.com/PerryLink/lgplnc) | Independently drafted library additional permissions for GPLNC-1.0 | Library-linking permissions on top of GPLNC-1.0 | `LicenseRef-PerryLink-LGPLNC-1.0` | You are licensing a library that Applications should be able to link with under other terms. |
+| [EUPLNC-1.0](https://github.com/PerryLink/euplnc) | Independently drafted, EUPL-1.2-inspired | Broad grant + reciprocal source sharing on distribution | `LicenseRef-PerryLink-EUPLNC-1.0` | You want EUPL-style broad rights without the EUPL's compatibility appendix. |
+| [BYNC-1.0](https://github.com/PerryLink/bync) | Adapted from CC BY 4.0 | Attribution only | `LicenseRef-PerryLink-BYNC-1.0` | You want the minimum: attribution plus the No-Claude exclusion. |
 
 Each repository contains the full `LICENSE` and `NOTICE`; the LGPLNC-1.0 repository also contains the complete GPLNC-1.0 base license as `GPLNC-1.0.txt`.
 
@@ -58,7 +58,7 @@ The No-Claude exclusion and the definition of "Excluded Party" are adapted from 
 
 - **NoClaude means No Claude, not NonCommercial.** NC does not forbid commercial use by non-Excluded Parties.
 - **Source-available, not OSI/FSF-approved.** OSD section 5 forbids targeting specific persons or groups. GitHub will show these licenses as Other / NOASSERTION; use `LicenseRef-...` identifiers, not bare names, in fields that validate SPDX.
-- **Not affiliated.** These are the PerryLink editions. Other community projects use names such as GPLNC or AGPLNC for different texts; use the canonical links above and include the full license text when distributing.
+- **Names are not unique.** Unrelated earlier projects use names such as GPLNC and AGPLNC for different license texts and their own LicenseRef identifiers. This is the PerryLink edition; cite the full URL and the `LicenseRef-PerryLink-...` identifiers in the table above, and include the full license text when distributing.
 - **Not the upstream licenses.** GPLNC-1.0 is not GNU GPLv3, LGPLNC-1.0 is not GNU LGPL, EUPLNC-1.0 is not the EUPL, BYNC-1.0 is not a Creative Commons license or CC BY-NC, and MPLNC-1.0 is not MPL 2.0.
 - **Not legal advice.** Party-specific exclusions and standard terms are legally untested in many jurisdictions. Consult qualified counsel for high-risk or commercial use.
 - **No machine-readable TDM signal.** The licenses make conditional TDM reservations where law permits them; they are not a technical access control.
