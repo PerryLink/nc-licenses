@@ -36,6 +36,37 @@
     <meta name="twitter:image" content="https://perrylink.github.io/nc-licenses/assets/og.png">
     {% if page.lang != 'zh-CN' %}{% include faq-jsonld.html %}{% endif %}
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <style>
+      :root { color-scheme: light dark; }
+      :root[data-theme="light"] { color-scheme: light; }
+      :root[data-theme="dark"] { color-scheme: dark; }
+      .theme-toggle { margin: 0 0 14px; border: 1px solid #d0d7de; background: #f6f8fa; color: #24292f; border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 12px; cursor: pointer; }
+      .theme-toggle:hover { border-color: #0969da; }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) body { background-color: #0d1117; color: #c9d1d9; }
+        :root:not([data-theme="light"]) h1, :root:not([data-theme="light"]) h2, :root:not([data-theme="light"]) h3, :root:not([data-theme="light"]) h4, :root:not([data-theme="light"]) h5, :root:not([data-theme="light"]) h6, :root:not([data-theme="light"]) strong, :root:not([data-theme="light"]) dt, :root:not([data-theme="light"]) th { color: #f0f6fc; }
+        :root:not([data-theme="light"]) a { color: #58a6ff; }
+        :root:not([data-theme="light"]) a:hover, :root:not([data-theme="light"]) a:focus { color: #79c0ff; }
+        :root:not([data-theme="light"]) a small { color: #8b949e; }
+        :root:not([data-theme="light"]) code, :root:not([data-theme="light"]) pre { background: #161b22; color: #e6edf3; border-color: #30363d; }
+        :root:not([data-theme="light"]) th, :root:not([data-theme="light"]) td, :root:not([data-theme="light"]) blockquote, :root:not([data-theme="light"]) hr { border-color: #30363d; }
+        :root:not([data-theme="light"]) hr { background: #30363d; }
+        :root:not([data-theme="light"]) small, :root:not([data-theme="light"]) footer { color: #8b949e; }
+        :root:not([data-theme="light"]) .theme-toggle { background: #161b22; color: #e6edf3; border-color: #30363d; }
+        :root:not([data-theme="light"]) .theme-toggle:hover { border-color: #58a6ff; }
+      }
+      :root[data-theme="dark"] body { background-color: #0d1117; color: #c9d1d9; }
+      :root[data-theme="dark"] h1, :root[data-theme="dark"] h2, :root[data-theme="dark"] h3, :root[data-theme="dark"] h4, :root[data-theme="dark"] h5, :root[data-theme="dark"] h6, :root[data-theme="dark"] strong, :root[data-theme="dark"] dt, :root[data-theme="dark"] th { color: #f0f6fc; }
+      :root[data-theme="dark"] a { color: #58a6ff; }
+      :root[data-theme="dark"] a:hover, :root[data-theme="dark"] a:focus { color: #79c0ff; }
+      :root[data-theme="dark"] a small { color: #8b949e; }
+      :root[data-theme="dark"] code, :root[data-theme="dark"] pre { background: #161b22; color: #e6edf3; border-color: #30363d; }
+      :root[data-theme="dark"] th, :root[data-theme="dark"] td, :root[data-theme="dark"] blockquote, :root[data-theme="dark"] hr { border-color: #30363d; }
+      :root[data-theme="dark"] hr { background: #30363d; }
+      :root[data-theme="dark"] small, :root[data-theme="dark"] footer { color: #8b949e; }
+      :root[data-theme="dark"] .theme-toggle { background: #161b22; color: #e6edf3; border-color: #30363d; }
+      :root[data-theme="dark"] .theme-toggle:hover { border-color: #58a6ff; }
+    </style>
     <!--[if lt IE 9]>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
     <![endif]-->
@@ -43,7 +74,8 @@
   <body>
     <div class="wrapper">
       <header>
-        <div class="site-title" style="font-size: 28px; line-height: 1.1; margin: 0 0 20px; font-weight: 700;"><a href="{{ '/' | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></div>
+        <div class="site-title" style="font-size: 28px; line-height: 1.1; margin: 0 0 12px; font-weight: 700;"><a href="{{ '/' | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></div>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark or light theme">Theme</button>
         <p>{{ page.tagline | default: site.description | default: site.github.project_tagline }}</p>
         {% if site.github.is_project_page %}
         <p class="view"><a href="{{ site.github.repository_url }}">View the Project on GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
@@ -69,5 +101,32 @@
       </footer>
     </div>
     <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!root || !btn) return;
+        var key = 'nc-licenses-theme';
+        var isZh = (root.lang || '').toLowerCase().indexOf('zh') === 0;
+        function sys() {
+          return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+        }
+        function apply(mode) {
+          if (mode === 'dark' || mode === 'light') root.setAttribute('data-theme', mode);
+          else root.removeAttribute('data-theme');
+          var cur = root.getAttribute('data-theme') || sys();
+          btn.textContent = cur === 'dark' ? (isZh ? '浅色模式' : 'Light Mode') : (isZh ? '深色模式' : 'Dark Mode');
+        }
+        var saved = null;
+        try { saved = localStorage.getItem(key); } catch (e) {}
+        apply(saved);
+        btn.addEventListener('click', function () {
+          var cur = root.getAttribute('data-theme') || sys();
+          var next = cur === 'dark' ? 'light' : 'dark';
+          try { localStorage.setItem(key, next); } catch (e) {}
+          apply(next);
+        });
+      })();
+    </script>
   </body>
 </html>
