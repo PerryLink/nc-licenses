@@ -1,0 +1,72 @@
+---
+layout: default
+title: "Interactive License Selector (Informational)"
+---
+
+<h1>NC License Family Selector</h1>
+
+<p><strong>Important Notice:</strong> This selector is an informational filter only and does <strong>not</strong> constitute legal advice. Every generated snippet pins the immutable <code>2026-12-21</code> revision of the PerryLink NC License Family (source-available, not OSI/FSF-approved).</p>
+
+<form id="nc-selector" style="max-width:680px;line-height:1.6;">
+  <fieldset style="margin-bottom:14px;padding:12px;">
+    <legend><strong>1. What kind of work are you licensing?</strong></legend>
+    <label><input type="radio" name="work" value="code" checked> Software / source code</label><br>
+    <label><input type="radio" name="work" value="docs"> Documentation, datasets, or creative/research works</label>
+  </fieldset>
+
+  <fieldset id="code-opts" style="margin-bottom:14px;padding:12px;">
+    <legend><strong>2. What reciprocity (copyleft) model do you want?</strong></legend>
+    <label><input type="radio" name="copyleft" value="gpl3" checked> Strong copyleft on distribution (GPLv3-derived)</label><br>
+    <label><input type="radio" name="copyleft" value="agpl3"> Strong copyleft + network service disclosure (AGPLv3-derived)</label><br>
+    <label><input type="radio" name="copyleft" value="gpl2"> Shorter strong copyleft, no express patent grant (GPLv2-derived)</label><br>
+    <label><input type="radio" name="copyleft" value="mpl2"> File-level copyleft (MPL-2.0-derived)</label><br>
+    <label><input type="radio" name="copyleft" value="lgpl"> Library linking permissions on top of GPLNC-1.0</label><br>
+    <label><input type="radio" name="copyleft" value="eupl"> EUPL-1.2-inspired reciprocal grant</label>
+  </fieldset>
+
+  <button type="button" id="gen-btn" style="padding:8px 16px;cursor:pointer;">Generate Pinned Snippet (2026-12-21)</button>
+</form>
+
+<div id="result" style="margin-top:20px;display:none;max-width:740px;">
+  <h2 id="res-title"></h2>
+  <p id="res-note"></p>
+  <h3>Machine-Readable Metadata</h3>
+  <pre><code id="res-meta"></code></pre>
+  <h3>REUSE.toml Snippet (REUSE Spec 3.3)</h3>
+  <pre><code id="res-reuse"></code></pre>
+</div>
+
+<script>
+(function () {
+  const MAP = {
+    docs:  { id: "LicenseRef-PerryLink-BYNC-1.0",   repo: "bync",   note: "Attribution + No-Claude restriction (adapted from CC BY 4.0)." },
+    gpl3:  { id: "LicenseRef-PerryLink-GPLNC-1.0",  repo: "gplnc",  note: "Strong distribution copyleft + No-Claude restriction (GPLv3-derived)." },
+    agpl3: { id: "LicenseRef-PerryLink-AGPLNC-1.0", repo: "agplnc", note: "Strong copyleft + network source offer + No-Claude restriction (AGPLv3-derived)." },
+    gpl2:  { id: "LicenseRef-PerryLink-GPL2NC-1.0", repo: "gpl2nc", note: "GPLv2-derived copyleft without express patent grant + No-Claude restriction." },
+    mpl2:  { id: "LicenseRef-PerryLink-MPLNC-1.0",  repo: "mplnc",  note: "File-level copyleft + No-Claude restriction (MPL-2.0-derived)." },
+    lgpl:  { id: "LicenseRef-PerryLink-LGPLNC-1.0", repo: "lgplnc", note: "Library additional permissions on GPLNC-1.0 (must also include GPLNC-1.0.txt & NOTICE)." },
+    eupl:  { id: "LicenseRef-PerryLink-EUPLNC-1.0", repo: "euplnc", note: "EUPL-1.2-inspired reciprocal license + No-Claude restriction." }
+  };
+
+  function toggle() {
+    const work = document.querySelector('input[name="work"]:checked').value;
+    document.getElementById("code-opts").style.display = work === "code" ? "block" : "none";
+  }
+  document.querySelectorAll('input[name="work"]').forEach(el => el.addEventListener("change", toggle));
+
+  document.getElementById("gen-btn").addEventListener("click", function () {
+    const work = document.querySelector('input[name="work"]:checked').value;
+    const key = work === "docs" ? "docs" : document.querySelector('input[name="copyleft"]:checked').value;
+    const pick = MAP[key];
+    document.getElementById("res-title").textContent = pick.id + " (Revision 2026-12-21)";
+    document.getElementById("res-note").textContent = pick.note + " Source repo: PerryLink/" + pick.repo + " (not OSI/FSF-approved; verify legal fit before adoption).";
+    document.getElementById("res-meta").textContent =
+      '# package.json\n"license": "' + pick.id + '"\n\n' +
+      '# pyproject.toml\nlicense = { text = "' + pick.id + '" }\n\n' +
+      '# Source header\n// SPDX-License-Identifier: ' + pick.id + '\n// Canonical edition: PerryLink/' + pick.repo + ' (revision 2026-12-21)';
+    document.getElementById("res-reuse").textContent =
+      'version = 1\n\n[[annotations]]\npath = "**"\nprecedence = "aggregate"\nSPDX-FileCopyrightText = "2026 <Your Name>"\nSPDX-License-Identifier = "' + pick.id + '"';
+    document.getElementById("result").style.display = "block";
+  });
+})();
+</script>
