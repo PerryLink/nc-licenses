@@ -7,7 +7,7 @@
     {% if page.lang == 'zh-CN' %}
       {% assign meta_title = page.title | default: 'No-Claude 许可证家族（PerryLink 版）' %}
     {% else %}
-      {% assign meta_title = 'No-Claude Copyleft & Attribution Licenses — PerryLink NC License Family' %}
+      {% assign meta_title = page.title | default: 'No-Claude Copyleft & Attribution Licenses — PerryLink NC License Family' %}
     {% endif %}
     {% assign meta_description = page.description | default: site.description %}
     <title>{{ meta_title | escape }}</title>
