@@ -5,7 +5,11 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% if page.lang == 'zh-CN' %}
-      {% assign meta_title = page.title | default: 'No-Claude 许可证家族（PerryLink 版）' %}
+      {% if page.path == 'README.md' or page.url == '/' or page.url == '/index.html' %}
+        {% assign meta_title = 'No-Claude Copyleft & Attribution Licenses — PerryLink NC License Family' %}
+      {% else %}
+        {% assign meta_title = page.title | default: 'No-Claude Copyleft & Attribution Licenses — PerryLink NC License Family' %}
+      {% endif %}
     {% else %}
       {% assign meta_title = page.title | default: 'No-Claude Copyleft & Attribution Licenses — PerryLink NC License Family' %}
     {% endif %}
