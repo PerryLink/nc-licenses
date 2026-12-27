@@ -1,6 +1,8 @@
 # No-Claude 许可证家族（PerryLink 版）
 
-[English page](https://perrylink.github.io/nc-licenses/) · [简体中文网页](https://perrylink.github.io/nc-licenses/zh/) · [GitHub English](https://github.com/PerryLink/nc-licenses/blob/main/README.md) · [GitHub 中文](https://github.com/PerryLink/nc-licenses/blob/main/README.zh-CN.md)
+ [English page](https://perrylink.github.io/nc-licenses/) · [简体中文网页](https://perrylink.github.io/nc-licenses/zh/) · [采用者](https://perrylink.github.io/nc-licenses/zh/adopters/) · [GitHub English](https://github.com/PerryLink/nc-licenses/blob/main/README.md) · [GitHub 中文](https://github.com/PerryLink/nc-licenses/blob/main/README.zh-CN.md)
+
+[![No Claude – PerryLink NC](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/zh/adopters/)
 
 *独立项目；与 Anthropic, PBC、自由软件基金会、Mozilla 基金会、Creative Commons 或欧盟无隶属或背书关系。*
 
@@ -13,6 +15,12 @@
 本仓库是 PerryLink 发布的七个 **PerryLink NC** 许可的索引。它们改编了 [MITNC-1.0](https://github.com/the-shop/mitnc) 与 [Apache 2.0-NC](https://github.com/try-works/apachenc) 采用的 No-Claude 排除，将工具使用条件扩展到所有被许可方，并为需要 copyleft 或署名义务的项目提供了带更强共享要求的版本。
 
 **状态：** 均为 source-available（源码可用）自定义许可，**不是** OSI 开源定义下的开源许可，未获 OSI 或 FSF 批准；没有 SPDX License List 官方标识符，请在机器可读元数据中使用下表的 `LicenseRef-PerryLink-...` 全名。
+
+## 采用情况
+
+截至 **2026-12-27**，已知至少 **26 个公开项目、15 个 owner** 使用本家族许可：**GPLNC-1.0 21 个、AGPLNC-1.0 5 个、BYNC-1.0 1 个**（Pika-To-Do 同时使用 GPLNC-1.0 与 AGPLNC-1.0，因此不同项目总数为 26）。示例包括 studyzy/imewlconverter（10,698★）与 shenglihalisen 的十个仓库。GPL2NC-1.0、MPLNC-1.0、LGPLNC-1.0、EUPLNC-1.0 暂无已知公开采用者。
+
+[采用者与证据](https://github.com/PerryLink/nc-licenses/blob/main/ADOPTERS.zh-CN.md) · [中文采用者页](https://perrylink.github.io/nc-licenses/zh/adopters/) · [徽章工具](https://github.com/PerryLink/nc-licenses/tree/main/badges)
 
 > **说明：** 本文件是便于中文读者理解的摘要，不构成法律意见。具体权利义务以每个仓库中的英文 `LICENSE` 文本为准。
 
@@ -141,6 +149,8 @@ No-Claude 排除条款与 Excluded Party 定义改编自 MITNC-1.0，Copyright (
 ## 本仓库的许可
 
 本仓库原创内容以 [BYNC-1.0](https://github.com/PerryLink/bync)（`LicenseRef-PerryLink-BYNC-1.0`）提供；[LEGAL-NOTES.md](https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md) 是信息性文件，不是许可文本。MITNC-1.0 通知、其他 NC 许可文本等第三方内容仍适用各自通知，不因本声明而重新许可。
+
+[`badges/`](https://github.com/PerryLink/nc-licenses/tree/main/badges) 中的徽章图形以 CC0 1.0 公共领域贡献提供；详见[徽章说明](https://github.com/PerryLink/nc-licenses/blob/main/badges/README.md)。徽章仅用于标识许可采用，不改变任何作品的许可条款。
 
 ## 另见
 

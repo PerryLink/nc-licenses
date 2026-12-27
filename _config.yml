@@ -10,3 +10,6 @@ exclude:
   - LEGAL-NOTES.md
   - GOVERNANCE.md
   - CHANGELOG.md
+  - ADOPTERS.md
+  - ADOPTERS.zh-CN.md
+  - badges/README.md

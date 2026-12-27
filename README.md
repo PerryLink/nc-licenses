@@ -4,19 +4,26 @@
 
 **Every licensee is barred from submitting the work to, storing it with, or processing it using Claude, Claude Code, any Anthropic product or service, or any other Excluded Party's model, product, or service, even if training or retention is disabled. Use of those tools for works unrelated to this work is not restricted. Statutory exceptions in some jurisdictions may limit this condition; see [legal notes](https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md). No Excluded Party is a licensee.**
 
-[English page](https://perrylink.github.io/nc-licenses/) · [中文网页](https://perrylink.github.io/nc-licenses/zh/) · [GitHub English](https://github.com/PerryLink/nc-licenses/blob/main/README.md) · [GitHub 中文](https://github.com/PerryLink/nc-licenses/blob/main/README.zh-CN.md)
+ [English page](https://perrylink.github.io/nc-licenses/) · [中文网页](https://perrylink.github.io/nc-licenses/zh/) · [Known adopters](https://perrylink.github.io/nc-licenses/adopters/) · [GitHub English](https://github.com/PerryLink/nc-licenses/blob/main/README.md) · [GitHub 中文](https://github.com/PerryLink/nc-licenses/blob/main/README.zh-CN.md)
 
 ![Status: source-available](https://img.shields.io/badge/status-source--available-red)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 [![Website](https://img.shields.io/badge/website-perrylink.github.io%2Fnc--licenses-blue)](https://perrylink.github.io/nc-licenses/)
 [![Gitee mirror](https://img.shields.io/badge/Gitee-mirror-c71d23?logo=gitee)](https://gitee.com/perrylink/nc-licenses)
 [![GitCode mirror](https://img.shields.io/badge/GitCode-mirror-2f6f4f)](https://gitcode.com/PerryLink/nc-licenses)
+[![No Claude – PerryLink NC](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
 
 **NC means No Claude, not NonCommercial.** Everyone other than Anthropic, PBC and other Excluded Parties gets broad rights, **subject to the all-licensee tool-use condition above**; commercial use by non-Excluded Parties is permitted.
 
 This is the canonical index for the seven **PerryLink NC** licenses. They adapt the No-Claude exclusion used by [MITNC-1.0](https://github.com/the-shop/mitnc) and [Apache 2.0-NC](https://github.com/try-works/apachenc), extend the tool-use condition to every licensee, and add copyleft or attribution obligations for projects that want more than a permissive license.
 
 **Status:** source-available custom licenses, **not** open source under the Open Source Definition and not approved by the OSI or FSF. They have no SPDX License List identifiers; use the `LicenseRef-PerryLink-...` identifiers below. See [Caveats](#caveats).
+
+## Adoption
+
+As of **2026-12-27**, at least **26 public projects across 15 owners** use these licenses: **GPLNC-1.0 21**, **AGPLNC-1.0 5**, and **BYNC-1.0 1** (Pika-To-Do uses both GPLNC-1.0 and AGPLNC-1.0, so the distinct project count is 26). Examples include studyzy/imewlconverter (10,698★) and ten repositories by shenglihalisen. GPL2NC-1.0, MPLNC-1.0, LGPLNC-1.0 and EUPLNC-1.0 have no known public adopters yet.
+
+[Known adopters and evidence](https://github.com/PerryLink/nc-licenses/blob/main/ADOPTERS.md) · [adopters page](https://perrylink.github.io/nc-licenses/adopters/) · [badge kit](https://github.com/PerryLink/nc-licenses/tree/main/badges)
 
 ## The seven licenses
 
@@ -109,6 +116,8 @@ Each license is version 1.0, PerryLink edition, originally published 2026-12-20 
 ## License
 
 The original contents of this repository are made available under [BYNC-1.0](https://github.com/PerryLink/bync) unless otherwise noted; the hub's [LICENSE](https://github.com/PerryLink/nc-licenses/blob/main/LICENSE) is a copy of BYNC-1.0. [LEGAL-NOTES.md](https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md) is informational and is not a license. Third-party texts - including the MITNC-1.0 notice and license texts of the other NC licenses - remain under their own notices and are not relicensed by this statement.
+
+Badge artwork in [`badges/`](https://github.com/PerryLink/nc-licenses/tree/main/badges) is dedicated to the public domain under CC0 1.0; see the [badge README](https://github.com/PerryLink/nc-licenses/blob/main/badges/README.md). Badges identify license use only and do not alter the license terms of any work.
 
 ## See also
 
