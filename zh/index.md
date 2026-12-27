@@ -11,7 +11,7 @@ permalink: /zh/
 
 [English page](https://perrylink.github.io/nc-licenses/) · [简体中文网页](https://perrylink.github.io/nc-licenses/zh/) · [GitHub English](https://github.com/PerryLink/nc-licenses/blob/main/README.md) · [GitHub 中文](https://github.com/PerryLink/nc-licenses/blob/main/README.zh-CN.md)
 
-[![No Claude – PerryLink NC](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/zh/adopters/)
+[![No Claude – License Family](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/zh/adopters/)
 *独立项目；与 Anthropic, PBC、自由软件基金会、Mozilla 基金会、Creative Commons 或欧盟无隶属或背书关系。*
 
 **所有被许可方都不得将作品提交给、存储于、或使用 Claude、Claude Code、任何 Anthropic 产品或服务、或其他 Excluded Party 的模型、产品或服务处理，即使关闭训练或保留亦然。将上述工具用于与本作品无关的其他作品不受限制。部分法域的法定例外可能限制该条件；详见英文 [LEGAL-NOTES.md](https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md)。Excluded Party 不是被许可方。**

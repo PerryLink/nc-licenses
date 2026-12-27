@@ -6,7 +6,7 @@ tagline: "Known public adopters and license evidence for the PerryLink NC Licens
 lang: en-US
 permalink: /adopters/
 ---
-[![PerryLink NC](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
+[![No Claude – License Family](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
 
 # Known adopters — PerryLink NC License Family
 

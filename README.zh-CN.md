@@ -2,7 +2,7 @@
 
  [English page](https://perrylink.github.io/nc-licenses/) · [简体中文网页](https://perrylink.github.io/nc-licenses/zh/) · [采用者](https://perrylink.github.io/nc-licenses/zh/adopters/) · [GitHub English](https://github.com/PerryLink/nc-licenses/blob/main/README.md) · [GitHub 中文](https://github.com/PerryLink/nc-licenses/blob/main/README.zh-CN.md)
 
-[![No Claude – PerryLink NC](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/zh/adopters/)
+[![No Claude – License Family](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/zh/adopters/)
 
 *独立项目；与 Anthropic, PBC、自由软件基金会、Mozilla 基金会、Creative Commons 或欧盟无隶属或背书关系。*
 

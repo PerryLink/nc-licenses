@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="22" viewBox="0 0 200 22" role="img" aria-label="No Claude: PerryLink NC License Family">
-<title>No Claude: PerryLink NC License Family</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="22" viewBox="0 0 200 22" role="img" aria-label="No Claude License Family">
+<title>No Claude License Family</title>
 <clipPath id="r"><rect width="200" height="22" rx="4"/></clipPath>
 <g clip-path="url(#r)">
 <rect width="76" height="22" fill="#24292f"/>
@@ -8,6 +8,6 @@
 </g>
 <g fill="#ffffff" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
 <text x="38" y="15">No Claude</text>
-<text x="138" y="15">PerryLink NC</text>
+<text x="138" y="15">License Family</text>
 </g>
 </svg>

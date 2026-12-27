@@ -6,22 +6,22 @@ Use the badge that matches the license. Link it to the license text or to the [k
 
 ## General adopter badge
 
-[![No Claude – PerryLink NC](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
+[![No Claude – License Family](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
 
 ```markdown
-[![No Claude – PerryLink NC](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
+[![No Claude – License Family](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
 ```
 
 ## Per-license badges
 
 | License | Preview | Markdown |
 | --- | --- | --- |
-| GPLNC-1.0 | [![PerryLink NC – GPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/gplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![PerryLink NC – GPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/gplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
-| AGPLNC-1.0 | [![PerryLink NC – AGPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/agplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![PerryLink NC – AGPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/agplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
-| GPL2NC-1.0 | [![PerryLink NC – GPL2NC-1.0](https://perrylink.github.io/nc-licenses/badges/gpl2nc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![PerryLink NC – GPL2NC-1.0](https://perrylink.github.io/nc-licenses/badges/gpl2nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
-| MPLNC-1.0 | [![PerryLink NC – MPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/mplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![PerryLink NC – MPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/mplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
-| LGPLNC-1.0 | [![PerryLink NC – LGPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/lgplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![PerryLink NC – LGPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/lgplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
-| EUPLNC-1.0 | [![PerryLink NC – EUPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/euplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![PerryLink NC – EUPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/euplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
-| BYNC-1.0 | [![PerryLink NC – BYNC-1.0](https://perrylink.github.io/nc-licenses/badges/bync.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![PerryLink NC – BYNC-1.0](https://perrylink.github.io/nc-licenses/badges/bync.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
+| GPLNC-1.0 | [![No Claude – GPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/gplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![No Claude – GPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/gplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
+| AGPLNC-1.0 | [![No Claude – AGPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/agplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![No Claude – AGPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/agplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
+| GPL2NC-1.0 | [![No Claude – GPL2NC-1.0](https://perrylink.github.io/nc-licenses/badges/gpl2nc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![No Claude – GPL2NC-1.0](https://perrylink.github.io/nc-licenses/badges/gpl2nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
+| MPLNC-1.0 | [![No Claude – MPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/mplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![No Claude – MPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/mplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
+| LGPLNC-1.0 | [![No Claude – LGPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/lgplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![No Claude – LGPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/lgplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
+| EUPLNC-1.0 | [![No Claude – EUPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/euplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![No Claude – EUPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/euplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
+| BYNC-1.0 | [![No Claude – BYNC-1.0](https://perrylink.github.io/nc-licenses/badges/bync.svg)](https://perrylink.github.io/nc-licenses/adopters/) | `[![No Claude – BYNC-1.0](https://perrylink.github.io/nc-licenses/badges/bync.svg)](https://perrylink.github.io/nc-licenses/adopters/)` |
 
-All badge files are plain SVGs in this directory. The names `PerryLink NC`, `GPLNC-1.0`, `AGPLNC-1.0`, `GPL2NC-1.0`, `MPLNC-1.0`, `LGPLNC-1.0`, `EUPLNC-1.0` and `BYNC-1.0` identify the license family; they do not alter the terms of any license.
+All badge files are plain SVGs in this directory. Badge faces show `No Claude` together with the license name, or `License Family` on the general badge; they do not display the publisher name. The license family is published as the PerryLink NC License Family. The names `GPLNC-1.0`, `AGPLNC-1.0`, `GPL2NC-1.0`, `MPLNC-1.0`, `LGPLNC-1.0`, `EUPLNC-1.0` and `BYNC-1.0` identify the licenses; none of these labels alters the terms of any license.

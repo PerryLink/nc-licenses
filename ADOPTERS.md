@@ -1,4 +1,4 @@
-[![PerryLink NC](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
+[![No Claude – License Family](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
 
 # Known adopters — PerryLink NC License Family
 

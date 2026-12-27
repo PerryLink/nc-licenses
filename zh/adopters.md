@@ -6,7 +6,7 @@ tagline: "PerryLink NC 许可证家族的已知公开采用者与许可证据。
 lang: zh-CN
 permalink: /zh/adopters/
 ---
-[![PerryLink NC 徽章](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/zh/adopters/)
+[![No Claude – License Family](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/zh/adopters/)
 
 # PerryLink NC 许可证家族 — 已知采用者
 

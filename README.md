@@ -11,7 +11,7 @@
 [![Website](https://img.shields.io/badge/website-perrylink.github.io%2Fnc--licenses-blue)](https://perrylink.github.io/nc-licenses/)
 [![Gitee mirror](https://img.shields.io/badge/Gitee-mirror-c71d23?logo=gitee)](https://gitee.com/perrylink/nc-licenses)
 [![GitCode mirror](https://img.shields.io/badge/GitCode-mirror-2f6f4f)](https://gitcode.com/PerryLink/nc-licenses)
-[![No Claude – PerryLink NC](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
+[![No Claude – License Family](https://perrylink.github.io/nc-licenses/badges/perrylink-nc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
 
 **NC means No Claude, not NonCommercial.** Everyone other than Anthropic, PBC and other Excluded Parties gets broad rights, **subject to the all-licensee tool-use condition above**; commercial use by non-Excluded Parties is permitted.
 
