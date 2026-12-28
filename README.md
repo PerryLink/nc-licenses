@@ -21,7 +21,7 @@ This is the canonical index for the seven **PerryLink NC** licenses. They adapt 
 
 ## Adoption
 
-As of **2026-12-27**, at least **26 public projects across 15 owners** use these licenses: **GPLNC-1.0 21**, **AGPLNC-1.0 5**, and **BYNC-1.0 1** (Pika-To-Do uses both GPLNC-1.0 and AGPLNC-1.0, so the distinct project count is 26). Examples include studyzy/imewlconverter (10,698★) and ten repositories by shenglihalisen. GPL2NC-1.0, MPLNC-1.0, LGPLNC-1.0 and EUPLNC-1.0 have no known public adopters yet.
+As of **2026-12-28**, at least **27 public projects across 16 owners** use these licenses: **GPLNC-1.0 21**, **AGPLNC-1.0 6**, and **BYNC-1.0 1** (Pika-To-Do uses both GPLNC-1.0 and AGPLNC-1.0, so the distinct project count is 27). Examples include studyzy/imewlconverter (10,698★) and ten repositories by shenglihalisen. GPL2NC-1.0, MPLNC-1.0, LGPLNC-1.0 and EUPLNC-1.0 have no known public adopters yet.
 
 [Known adopters and evidence](https://github.com/PerryLink/nc-licenses/blob/main/ADOPTERS.md) · [adopters page](https://perrylink.github.io/nc-licenses/adopters/) · [badge kit](https://github.com/PerryLink/nc-licenses/tree/main/badges)
 
