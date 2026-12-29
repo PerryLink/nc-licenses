@@ -2,9 +2,9 @@
 
 # Known adopters — PerryLink NC License Family
 
-**Snapshot verified 2026-12-28.** At least **27 public projects across 16 owners** use a PerryLink NC license: **GPLNC-1.0 21**, **AGPLNC-1.0 6**, and **BYNC-1.0 1**. Pika-To-Do uses both GPLNC-1.0 and AGPLNC-1.0, so those counts overlap and the distinct project total is 27. GPL2NC-1.0, MPLNC-1.0, LGPLNC-1.0 and EUPLNC-1.0 have no verified public adopters yet.
+**Snapshot verified 2026-12-29.** At least **29 public projects across 18 owners** use a PerryLink NC license: **GPLNC-1.0 22**, **AGPLNC-1.0 7**, and **BYNC-1.0 1**. Pika-To-Do uses both GPLNC-1.0 and AGPLNC-1.0, so those counts overlap and the distinct project total is 29. GPL2NC-1.0, MPLNC-1.0, LGPLNC-1.0 and EUPLNC-1.0 have no verified public adopters yet.
 
-Ten of the 27 projects are from [shenglihalisen](https://github.com/shenglihalisen); the highest-star adopters include [studyzy/imewlconverter](https://github.com/studyzy/imewlconverter) (10,698★), [benbaobaoshigemi/AnyCam](https://github.com/benbaobaoshigemi/AnyCam) (42★), [star-picker/QQNT-Database-Export-Tool](https://github.com/star-picker/QQNT-Database-Export-Tool) (19★), [pikaaa345/Pika-To-Do](https://github.com/pikaaa345/Pika-To-Do) (11★), and [WawaDevX/Atom3](https://github.com/WawaDevX/Atom3) (3★).
+Ten of the 29 projects are from [shenglihalisen](https://github.com/shenglihalisen); the highest-star adopters include [studyzy/imewlconverter](https://github.com/studyzy/imewlconverter) (10,699★), [benbaobaoshigemi/AnyCam](https://github.com/benbaobaoshigemi/AnyCam) (43★), [star-picker/QQNT-Database-Export-Tool](https://github.com/star-picker/QQNT-Database-Export-Tool) (19★), [pikaaa345/Pika-To-Do](https://github.com/pikaaa345/Pika-To-Do) (11★), and [WawaDevX/Atom3](https://github.com/WawaDevX/Atom3) (3★).
 
 This is a factual, non-exhaustive snapshot based on public license files at the linked commits. Some projects apply a license to only part of the repository; see Notes. Listing does not imply endorsement or review by the project owner. Stars are point-in-time GitHub values. These are source-available custom licenses, not OSI/FSF-approved open source; see [legal notes](https://github.com/PerryLink/nc-licenses/blob/main/LEGAL-NOTES.md).
 
@@ -12,21 +12,21 @@ This is a factual, non-exhaustive snapshot based on public license files at the 
 
 | License | Public projects |
 | --- | ---: |
-| [GPLNC-1.0](https://github.com/PerryLink/gplnc) | 21 |
-| [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | 6 |
+| [GPLNC-1.0](https://github.com/PerryLink/gplnc) | 22 |
+| [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | 7 |
 | [BYNC-1.0](https://github.com/PerryLink/bync) | 1 |
 | [GPL2NC-1.0](https://github.com/PerryLink/gpl2nc) / [MPLNC-1.0](https://github.com/PerryLink/mplnc) / [LGPLNC-1.0](https://github.com/PerryLink/lgplnc) / [EUPLNC-1.0](https://github.com/PerryLink/euplnc) | 0 |
-| **Distinct projects** | **27** |
-| **Owners** | **16** |
+| **Distinct projects** | **29** |
+| **Owners** | **18** |
 
 Pika-To-Do is counted in both GPLNC-1.0 and AGPLNC-1.0; the distinct project count removes that overlap.
 
 ## Adopters
 
-| Project | Owner | License(s) | License evidence | Stars (2026-12-28) | Notes |
+| Project | Owner | License(s) | License evidence | Stars (2026-12-29) | Notes |
 | --- | --- | --- | --- | ---: | --- |
-| [studyzy/imewlconverter](https://github.com/studyzy/imewlconverter) | [studyzy](https://github.com/studyzy) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) | [LICENSE@159e48129](https://github.com/studyzy/imewlconverter/blob/159e4812930c996be83e7fadad6661c153cd746b/LICENSE) | 10,698 |  |
-| [benbaobaoshigemi/AnyCam](https://github.com/benbaobaoshigemi/AnyCam) | [benbaobaoshigemi](https://github.com/benbaobaoshigemi) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) | [LICENSE@977548dbe](https://github.com/benbaobaoshigemi/AnyCam/blob/977548dbe01ffbbad94c540d56778c16dd466b87/LICENSE) | 42 |  |
+| [studyzy/imewlconverter](https://github.com/studyzy/imewlconverter) | [studyzy](https://github.com/studyzy) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) | [LICENSE@159e48129](https://github.com/studyzy/imewlconverter/blob/159e4812930c996be83e7fadad6661c153cd746b/LICENSE) | 10699 |  |
+| [benbaobaoshigemi/AnyCam](https://github.com/benbaobaoshigemi/AnyCam) | [benbaobaoshigemi](https://github.com/benbaobaoshigemi) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) | [LICENSE@977548dbe](https://github.com/benbaobaoshigemi/AnyCam/blob/977548dbe01ffbbad94c540d56778c16dd466b87/LICENSE) | 43 |  |
 | [pikaaa345/Pika-To-Do](https://github.com/pikaaa345/Pika-To-Do) | [pikaaa345](https://github.com/pikaaa345) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) + [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | [components/task-desktop/LICENSE@3bd10a326](https://github.com/pikaaa345/Pika-To-Do/blob/3bd10a32611556698f3dd3f309d8a7e82ee0a946/components/task-desktop/LICENSE)<br>[components/pika-sync/server/LICENSE@3bd10a326](https://github.com/pikaaa345/Pika-To-Do/blob/3bd10a32611556698f3dd3f309d8a7e82ee0a946/components/pika-sync/server/LICENSE) | 11 | Clients under GPLNC-1.0; sync server under AGPLNC-1.0 |
 | [shenglihalisen/medreview](https://github.com/shenglihalisen/medreview) | [shenglihalisen](https://github.com/shenglihalisen) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) | [LICENSE@ac6a9109e](https://github.com/shenglihalisen/medreview/blob/ac6a9109ecb4be7fbf8b8e94db889b24e2e445dc/LICENSE) | 3 |  |
 | [GodofTheFallen/Computational-Graph](https://github.com/GodofTheFallen/Computational-Graph) | [GodofTheFallen](https://github.com/GodofTheFallen) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) | [LICENSE@fa7fc08e8](https://github.com/GodofTheFallen/Computational-Graph/blob/fa7fc08e8657207c1bf1f90ff369ba6684940ad6/LICENSE) | 1 |  |
@@ -46,11 +46,13 @@ Pika-To-Do is counted in both GPLNC-1.0 and AGPLNC-1.0; the distinct project cou
 | [shenglihalisen/sozvon-clients](https://github.com/shenglihalisen/sozvon-clients) | [shenglihalisen](https://github.com/shenglihalisen) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) | [LICENSE@29b766d0c](https://github.com/shenglihalisen/sozvon-clients/blob/29b766d0c223912bcbf22470e11e9942312fb8c4/LICENSE) | 0 |  |
 | [shenglihalisen/TeacherCaller](https://github.com/shenglihalisen/TeacherCaller) | [shenglihalisen](https://github.com/shenglihalisen) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) | [LICENSE@fdd55b333](https://github.com/shenglihalisen/TeacherCaller/blob/fdd55b3333d804bf4e7aaac524bd5a5e912a3360/LICENSE) | 0 | Archived repository |
 | [SntDan/HNCS-DCP-for-LrC](https://github.com/SntDan/HNCS-DCP-for-LrC) | [SntDan](https://github.com/SntDan) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) | [LICENSE@905ac187a](https://github.com/SntDan/HNCS-DCP-for-LrC/blob/905ac187a43d262e70304a8c726db0ef6fc8877e/LICENSE) | 0 |  |
+| [J-C-2026/QuietHome-TVdesktop](https://github.com/J-C-2026/QuietHome-TVdesktop) | [J-C-2026](https://github.com/J-C-2026) | [GPLNC-1.0](https://github.com/PerryLink/gplnc) | [LICENSE@76a1a8298](https://github.com/J-C-2026/QuietHome-TVdesktop/blob/76a1a8298733af867ce2a1fde5672116bb8761ea/LICENSE) | 0 |  |
 | [star-picker/QQNT-Database-Export-Tool](https://github.com/star-picker/QQNT-Database-Export-Tool) | [star-picker](https://github.com/star-picker) | [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | [LICENSE@b3cc6af37](https://github.com/star-picker/QQNT-Database-Export-Tool/blob/b3cc6af370db608eccd75c3af3b57afe1b28786d/LICENSE) | 19 |  |
 | [WawaDevX/Atom3](https://github.com/WawaDevX/Atom3) | [WawaDevX](https://github.com/WawaDevX) | [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | [LICENSE@64b7370f4](https://github.com/WawaDevX/Atom3/blob/64b7370f4ab4d5eb94d00c6cda8968e133c6d58d/LICENSE) | 3 |  |
 | [longme179/wayland-VINput](https://github.com/longme179/wayland-VINput) | [longme179](https://github.com/longme179) | [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | [LICENSE@c02af4a515](https://github.com/longme179/wayland-VINput/blob/c02af4a515a92605f477db8fd691f8e3d8a46890/LICENSE) | 1 |  |
 | [AlphardPaarthurnax/MoreChemicalExpansions](https://github.com/AlphardPaarthurnax/MoreChemicalExpansions) | [AlphardPaarthurnax](https://github.com/AlphardPaarthurnax) | [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | [LICENSE@098788907](https://github.com/AlphardPaarthurnax/MoreChemicalExpansions/blob/0987889078fd19d82adb5718de52f33a57ad6f89/LICENSE) | 0 |  |
 | [NaturalSelect/SystemLibrary](https://github.com/NaturalSelect/SystemLibrary) | [NaturalSelect](https://github.com/NaturalSelect) | [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | [LICENSE@be5b91377](https://github.com/NaturalSelect/SystemLibrary/blob/be5b91377f2b7dffa588c52abec912ddd40aeceb/LICENSE) | 0 |  |
+| [xylagbx/Obsidian-Sync-Backup](https://github.com/xylagbx/Obsidian-Sync-Backup) | [xylagbx](https://github.com/xylagbx) | [AGPLNC-1.0](https://github.com/PerryLink/agplnc) | [LICENSE@546cc7728](https://github.com/xylagbx/Obsidian-Sync-Backup/blob/546cc7728b389d546f1c8a1a7626c9ce3df63ef7/LICENSE) | 0 |  |
 | [Amiyadesi/sayori-articles](https://github.com/Amiyadesi/sayori-articles) | [Amiyadesi](https://github.com/Amiyadesi) | [BYNC-1.0](https://github.com/PerryLink/bync) | [LICENSE@4b7aac446](https://github.com/Amiyadesi/sayori-articles/blob/4b7aac446ed983ec003c77f116412d49b0bc286d/LICENSE) | 2 |  |
 
 ## Badges
