@@ -26,7 +26,7 @@ permalink: /zh/
 
 ## 采用情况
 
-截至 **2026-12-29**，已知至少 **29 个公开项目、18 个 owner** 使用本家族许可：**GPLNC-1.0 22 个、AGPLNC-1.0 7 个、BYNC-1.0 1 个**（Pika-To-Do 同时使用 GPLNC-1.0 与 AGPLNC-1.0，因此不同项目总数为 29）。示例包括 studyzy/imewlconverter（10,699★）与 shenglihalisen 的十个仓库。GPL2NC-1.0、MPLNC-1.0、LGPLNC-1.0、EUPLNC-1.0 暂无已知公开采用者。
+截至 **2026-12-31**，已知至少 **38 个公开项目、24 个 owner** 使用本家族许可：**GPLNC-1.0 26 个、AGPLNC-1.0 12 个、BYNC-1.0 1 个**（Pika-To-Do 同时使用 GPLNC-1.0 与 AGPLNC-1.0，因此不同项目总数为 38）。示例包括 studyzy/imewlconverter（10,706★）与 shenglihalisen 的十个仓库。GPL2NC-1.0、MPLNC-1.0、LGPLNC-1.0、EUPLNC-1.0 暂无已知公开采用者。
 
 [采用者与证据](https://github.com/PerryLink/nc-licenses/blob/main/ADOPTERS.zh-CN.md) · [中文采用者页](https://perrylink.github.io/nc-licenses/zh/adopters/) · [徽章工具](https://github.com/PerryLink/nc-licenses/tree/main/badges)
 
